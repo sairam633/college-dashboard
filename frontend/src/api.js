@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:5000/api", // change to Render URL after deploy
+  baseURL: "https://college-dashboard-67x3.onrender.com",
 });
 
 export default API;
